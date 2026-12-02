@@ -23,7 +23,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/deadmanssnitch-operator-tenant/openshift/deadmanssnitch-operator:on-pr-{{revision}}-hummingbird
+    value: quay.io/redhat-user-workloads/deadmanssnitch-operator-tenant/openshift/deadmanssnitch-operator-hummingbird:on-pr-{{revision}}
   - name: image-expires-after
     value: 5d
   - name: dockerfile
@@ -31,7 +31,7 @@ spec:
   - name: path-context
     value: .
   taskRunTemplate:
-    serviceAccountName: build-pipeline-deadmanssnitch-operator
+    serviceAccountName: build-pipeline-deadmanssnitch-operator-hummingbird
   workspaces:
   - name: git-auth
     secret:
