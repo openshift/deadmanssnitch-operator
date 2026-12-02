@@ -22,13 +22,13 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/deadmanssnitch-operator-tenant/openshift/deadmanssnitch-operator:{{revision}}-hummingbird
+    value: quay.io/redhat-user-workloads/deadmanssnitch-operator-tenant/openshift/deadmanssnitch-operator-hummingbird:{{revision}}
   - name: dockerfile
     value: build/Dockerfile.hummingbird
   - name: path-context
     value: .
   taskRunTemplate:
-    serviceAccountName: build-pipeline-deadmanssnitch-operator
+    serviceAccountName: build-pipeline-deadmanssnitch-operator-hummingbird
   workspaces:
   - name: git-auth
     secret:
