@@ -4,7 +4,7 @@ WORKDIR /go/src/github.com/openshift/deadmanssnitch-operator
 ENV GOFLAGS=""
 RUN make go-build
 
-FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:dda4ca9f205064c1391168713fae4dfe32057f3a1e619540db34f9d167b71c74 AS runner
+FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:727edca2d13cec285f3556a3aa6be36c2fc0ca7825cc2aa0ced3c6fc16fa027a AS runner
 ENV OPERATOR_BIN=deadmanssnitch-operator
 
 WORKDIR /
