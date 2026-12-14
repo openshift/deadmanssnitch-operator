@@ -12,6 +12,10 @@ parameters:
   - name: OPERATOR_IMAGE
     required: true
     description: Operator container image URL
+  - name: RUNTIME_IMAGE_TAG_SUFFIX
+    value: ""
+    required: false
+    description: Optional suffix appended to the operator runtime image tag
   - name: REPO_NAME
     value: deadmanssnitch-operator
     required: true
@@ -37,7 +41,7 @@ objects:
     spec:
       image: ${PKO_IMAGE}:${IMAGE_TAG}
       config:
-        image: ${OPERATOR_IMAGE}:${IMAGE_TAG}
+        image: ${OPERATOR_IMAGE}:${IMAGE_TAG}${RUNTIME_IMAGE_TAG_SUFFIX}
         silentAlertLegalEntityIds: ${{SILENT_ALERT_LEGALENTITY_IDS}}
         deadmanssnitchOsdTags: ${{DEADMANSSNITCH_OSD_TAGS}}
         fedramp: ${FEDRAMP}
