@@ -4,7 +4,7 @@ WORKDIR /go/src/github.com/openshift/deadmanssnitch-operator
 ENV GOFLAGS=""
 RUN make go-build
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796881798
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1797496055
 ENV OPERATOR_BIN=deadmanssnitch-operator
 
 WORKDIR /root/
